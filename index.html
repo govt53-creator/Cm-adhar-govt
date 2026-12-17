@@ -1,102 +1,262 @@
 <!doctype html>
 <html lang="hi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CM-KAMAL | शैक्षणिक डेमो</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UI अभ्यास प्रोजेक्ट | शैक्षणिक डेमो</title>
 <style>
-:root{--navy:#19395f;--blue:#203f68;--orange:#f47716;--gold:#f5c21b;--bg:#f1f3f8;--red:#bd5555}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#24364b;font-family:Arial,"Noto Sans Devanagari",sans-serif}.demo{background:#fff2c9;color:#714b00;text-align:center;padding:7px 10px;font-size:12px;font-weight:700;letter-spacing:.2px;border-bottom:1px solid #e6cf8a}.govbar{background:#1c3658;color:#fff;padding:5px 5%;font-size:10px;display:flex;justify-content:space-between}.herohead{background:#fffdf0;border-bottom:3px solid var(--orange);padding:12px 4%;display:grid;grid-template-columns:100px 1fr 100px;align-items:center;gap:10px;text-align:center}.portrait{height:104px;border-radius:50%;background:linear-gradient(145deg,#f6d5a6,#e7a77b);display:grid;place-items:center;color:#633b25;font-weight:bold;font-size:12px;border:3px solid #eee}.portrait.right{background:linear-gradient(145deg,#e7e3d6,#aaa99d)}.seal{width:78px;height:78px;border:3px double #a88a35;border-radius:50%;display:grid;place-items:center;margin:auto;background:#fff8d9;color:#775d1d;font-size:12px;font-weight:bold;line-height:1.3}.brand h1{font-size:17px;margin:7px 0 2px;color:#17365c}.brand p{margin:0;color:#b35a1b;font-size:12px;font-weight:bold}.nav{background:var(--navy);display:flex;flex-wrap:wrap;justify-content:center;gap:0;padding:0 3%}.nav a{color:white;text-decoration:none;padding:13px 14px;font-size:12px;border-bottom:2px solid transparent}.nav a.active,.nav a:hover{border-color:#f7c51d;background:#ffffff12}.banner{min-height:240px;background:linear-gradient(130deg,#f66a08,#ff8a25);color:white;text-align:center;padding:25px 5% 15px;position:relative;overflow:hidden}.banner .quote{background:#fffdf3;color:#333;border-radius:18px;padding:14px 18px;max-width:600px;margin:0 auto 15px;font-size:12px;line-height:1.65}.banner h2{font-size:16px;margin:8px}.banner .leaders{font-size:35px;letter-spacing:10px;margin:12px}.dots{letter-spacing:7px;font-size:18px}.home-card{max-width:900px;margin:28px auto;background:#fffdf3;border:1px solid #e4e4dc;border-radius:5px;padding:28px 34px;box-shadow:0 3px 12px #0000000b}.home-card h2{font-size:25px;color:#203d60;margin:0 0 12px}.home-card p{font-size:13px;color:#555}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:5px;padding:10px 15px;background:#bd5b13;color:#fff;font-weight:bold;cursor:pointer}.btn.blue{background:#1d426d}.btn.light{background:#fff;color:#555;border:1px solid #aaa}.wrap{max-width:900px;margin:22px auto;padding:0 14px}.panel{background:#fff;border:1px solid #e4e7eb;border-radius:4px;margin:14px 0;box-shadow:0 2px 8px #00000008;overflow:hidden}.panel h3{background:var(--navy);color:white;font-size:14px;margin:0;padding:10px 14px;border-left:5px solid var(--gold)}.inside{padding:14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}.field label{display:block;font-size:13px;margin-bottom:6px;font-weight:600}.field input,.field select{width:100%;min-height:39px;border:1px solid #cfd4dc;border-radius:4px;padding:8px 10px;background:#f8f9fb;font-size:13px;color:#334}.hint{font-size:12px;color:var(--red);margin:5px 0 0}.required{color:#b33}.radio-list{display:flex;flex-wrap:wrap;gap:13px 20px;font-size:13px}.radio-list label,.checks label{display:flex;align-items:flex-start;gap:7px;line-height:1.5}.checks{display:grid;gap:11px;color:#647184;font-size:13px}.notice{background:#fff4c8;color:#785d16;padding:12px;border-radius:4px;font-size:13px;line-height:1.6;margin:12px 0}.actions.bottom{justify-content:flex-end}.hidden{display:none}.page{display:none}.page.show{display:block}footer{text-align:center;color:#6d7784;padding:18px;font-size:11px;border-top:4px solid var(--orange);margin-top:25px}
-@media(max-width:600px){.herohead{grid-template-columns:62px 1fr 62px;padding:9px 8px;gap:5px}.portrait{height:62px;font-size:9px}.seal{width:57px;height:57px;font-size:9px}.brand h1{font-size:13px}.brand p{font-size:10px}.nav a{padding:11px 8px;font-size:11px}.banner{min-height:220px;padding:18px 4%}.banner .quote{font-size:10px}.home-card{margin:18px 12px;padding:22px 18px}.home-card h2{font-size:21px}.wrap{padding:0 10px;margin:14px auto}.grid,.grid.three,.grid.four{grid-template-columns:1fr 1fr}.inside{padding:11px}.panel h3{font-size:13px}.field label{font-size:12px}.radio-list{gap:10px 13px}}
-@media(max-width:390px){.grid,.grid.three,.grid.four{grid-template-columns:1fr}.portrait{height:54px}.brand h1{font-size:12px}}
-</style>
+:root{--navy:#15365b;--blue:#24527d;--orange:#e87522;--gold:#f2bd36;--bg:#f4f6fa;--red:#b64c4c;--green:#1f7a4c;--ink:#1e2d40;--muted:#66758a;--line:#e3e8ef}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;background:linear-gradient(180deg,#f5f7fb 0%,#eef2f7 100%);color:var(--ink);line-height:1.55}
+.demo-bar{position:sticky;top:0;z-index:20;background:#fff7df;color:#76500b;text-align:center;padding:8px 12px;font-size:12px;font-weight:700;border-bottom:1px solid #f0d99c}
+.topbar{background:#102b49;color:#fff;padding:7px clamp(14px,5vw,70px);font-size:11px;display:flex;justify-content:space-between}
+.herohead{background:linear-gradient(110deg,#fffdf5,#fff 52%,#fff8e9);border-bottom:4px solid var(--orange);padding:16px clamp(12px,4vw,60px);display:grid;grid-template-columns:clamp(60px,9vw,100px) minmax(0,1fr) clamp(60px,9vw,100px);align-items:center;gap:14px;text-align:center}
+.avatar-box{height:clamp(60px,9vw,96px);aspect-ratio:1;border-radius:16px;background:linear-gradient(145deg,#f7e4ca,#e9b98c);border:1px solid #e6d2b9;display:grid;place-items:center;color:#633b25;font-weight:bold;font-size:10px;margin:auto}
+.avatar-box.right{background:linear-gradient(145deg,#e9edf1,#c8d0d8);color:#3a4756}
+.seal{width:clamp(54px,7vw,76px);height:clamp(54px,7vw,76px);border:2px solid #c39b3d;border-radius:50%;display:grid;place-items:center;margin:auto;background:#fff8d9;color:#775d1d;font-size:10px;font-weight:bold;line-height:1.2}
+.brand h1{font-size:clamp(14px,2vw,21px);margin:8px 0 3px;color:#17365c}
+.brand p{margin:0;color:#b35a1b;font-size:clamp(10px,1.3vw,13px);font-weight:bold}
+.nav{position:sticky;top:35px;z-index:15;background:var(--navy);display:flex;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:0 clamp(8px,3vw,40px);box-shadow:0 4px 12px #0b254014}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:#fff;text-decoration:none;white-space:nowrap;padding:13px 16px;font-size:12px;border-bottom:3px solid transparent;transition:background .2s,border-color .2s}
+.nav a.active,.nav a:hover{border-color:var(--gold);background:#ffffff14}
 
-<style>
-/* Professional visual refresh */
-:root{--navy:#15365b;--blue:#24527d;--orange:#e87522;--gold:#f2bd36;--bg:#f4f6fa;--red:#b64c4c;--ink:#1e2d40;--muted:#66758a;--line:#e3e8ef}
-body{font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;background:linear-gradient(180deg,#f5f7fb 0%,#eef2f7 100%);color:var(--ink);line-height:1.55}
-.demo{position:sticky;top:0;z-index:20;background:#fff7df;color:#76500b;border-bottom:1px solid #f0d99c;padding:8px 12px;font-size:11px;letter-spacing:.15px}
-.govbar{background:#102b49;padding:7px clamp(14px,5vw,70px);font-size:11px;letter-spacing:.2px}
-.herohead{padding:18px clamp(12px,4vw,60px);grid-template-columns:clamp(64px,10vw,112px) minmax(0,1fr) clamp(64px,10vw,112px);gap:clamp(8px,2vw,22px);background:linear-gradient(110deg,#fffdf5,#fff 52%,#fff8e9);border-bottom:4px solid var(--orange)}
-.portrait{height:clamp(64px,10vw,108px);aspect-ratio:1;border-radius:18px;background:linear-gradient(145deg,#f7e4ca,#e9b98c);border:1px solid #e6d2b9;box-shadow:0 5px 15px #182f4b12;font-size:11px}.portrait.right{background:linear-gradient(145deg,#e9edf1,#c8d0d8)}
-.seal{width:clamp(54px,7vw,76px);height:clamp(54px,7vw,76px);border:2px solid #c39b3d;box-shadow:0 3px 12px #a88a3520;font-size:11px}
-.brand h1{font-size:clamp(14px,2vw,21px);line-height:1.35;margin:9px 0 4px;letter-spacing:-.25px}.brand p{font-size:clamp(10px,1.3vw,13px);letter-spacing:.15px}
-.nav{position:sticky;top:34px;z-index:15;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:0 clamp(8px,3vw,40px);box-shadow:0 4px 12px #0b254014}.nav::-webkit-scrollbar{display:none}.nav a{white-space:nowrap;padding:14px 17px;font-size:12px;transition:background .2s,border-color .2s}.nav a.active{font-weight:700;border-bottom:3px solid var(--gold);background:#ffffff12}
-.banner{min-height:245px;background:radial-gradient(ellipse at 50% 110%,#ffb15e 0%,transparent 46%),linear-gradient(125deg,#e85c0b,#f77b1c 58%,#f59a35);padding:30px 5% 22px}.banner:before,.banner:after{content:"";position:absolute;border:1px solid #ffffff30;border-radius:50%;width:260px;height:260px;top:-155px;left:-80px}.banner:after{left:auto;right:-90px;top:auto;bottom:-190px;width:330px;height:330px}.banner .quote{position:relative;z-index:1;max-width:720px;padding:17px 22px;border:1px solid #ffffffa8;box-shadow:0 8px 24px #78300022;font-size:13px}.banner h2{position:relative;z-index:1;font-size:clamp(16px,2.2vw,21px);letter-spacing:.2px}.banner .leaders{position:relative;z-index:1;font-size:38px;letter-spacing:12px;text-shadow:0 3px 10px #8c3a1833}.dots{position:relative;z-index:1}
-.home-card{max-width:940px;margin:30px auto;padding:clamp(22px,4vw,38px);border:1px solid #e8e6dc;border-radius:14px;background:linear-gradient(120deg,#fff 0%,#fffdf5 100%);box-shadow:0 12px 35px #1b35500d}.home-card h2{font-size:clamp(21px,3vw,28px);letter-spacing:-.4px}.home-card p{font-size:14px;line-height:1.7;color:var(--muted);max-width:680px}
-.btn{border-radius:8px;padding:11px 17px;font-size:13px;box-shadow:0 3px 8px #8c48151a;transition:transform .15s,filter .15s}.btn:hover{filter:brightness(1.05);transform:translateY(-1px)}.btn.blue{background:linear-gradient(135deg,#173b63,#285987)}.btn.light{box-shadow:none;background:#fff;border-color:#cbd4df}
-.wrap{max-width:940px;padding:0 16px;margin:28px auto}.panel{border:1px solid var(--line);border-radius:11px;margin:17px 0;box-shadow:0 5px 18px #18314d09}.panel h3{padding:12px 16px;font-size:14px;letter-spacing:.1px;background:linear-gradient(100deg,#17385d,#244c75);border-left:5px solid var(--gold)}.inside{padding:clamp(13px,2.2vw,20px)}
-.field label{font-size:13px;color:#34465c}.field input,.field select{min-height:43px;border:1px solid #d3dbe5;border-radius:7px;background:#fbfcfe;padding:10px 12px;transition:border-color .15s,box-shadow .15s}.field input:focus,.field select:focus{outline:none;border-color:#5483ad;box-shadow:0 0 0 3px #5483ad20;background:white}.radio-list{gap:12px 22px;color:#3c4e63}.radio-list input,.checks input{accent-color:#24527d;width:16px;height:16px;flex:0 0 auto;margin-top:2px}.checks{gap:13px}.notice{border:1px solid #f0dfa5;border-radius:8px;background:#fff8df;color:#705616;padding:13px 15px}.hint{line-height:1.5}.actions.bottom{padding:6px 0 20px}
-footer{background:#142f4e;color:#dce5ef;border-top:4px solid var(--orange);padding:22px 12px;line-height:1.7}
-@media(max-width:600px){.govbar{font-size:9px}.herohead{padding:11px 8px;grid-template-columns:54px minmax(0,1fr) 54px}.portrait{height:52px;border-radius:13px;font-size:8px}.seal{width:52px;height:52px;font-size:8px}.brand h1{font-size:12px}.brand p{font-size:9px}.nav{top:32px}.nav a{padding:12px 12px;font-size:11px}.banner{min-height:210px;padding:20px 12px}.banner .quote{font-size:10px;padding:12px 14px}.home-card{margin:17px 10px;padding:21px 17px;border-radius:12px}.home-card h2{font-size:20px}.home-card p{font-size:12px}.wrap{margin:16px auto;padding:0 10px}.panel{margin:13px 0}.panel h3{font-size:12px;padding:11px 12px}.inside{padding:12px}.grid,.grid.three,.grid.four{grid-template-columns:1fr 1fr}.field input,.field select{min-height:41px;font-size:12px}.actions .btn{font-size:11px;padding:10px 12px}}
-@media(max-width:360px){.grid,.grid.three,.grid.four{grid-template-columns:1fr}.herohead{grid-template-columns:44px minmax(0,1fr) 44px}.portrait{height:43px}.brand h1{font-size:11px}.nav a{padding:11px 9px}}
-</style>
+/* Slider */
+.banner{min-height:255px;background:radial-gradient(ellipse at 50% 110%,#ffb15e 0%,transparent 46%),linear-gradient(125deg,#e85c0b,#f77b1c 58%,#f59a35);color:#fff;text-align:center;padding:28px 5% 18px;position:relative;overflow:hidden}
+.slide-track{max-width:740px;margin:0 auto;position:relative;z-index:2;transition:opacity .3s ease,transform .3s ease}
+.banner .quote{background:#fffdf3;color:#2b3645;border-radius:14px;padding:15px 20px;margin:0 auto 14px;font-size:13px;line-height:1.6;box-shadow:0 8px 24px #78300022}
+.banner h2{font-size:clamp(16px,2.2vw,22px);margin:6px 0 12px}
+.slide-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:4;border:0;border-radius:8px;width:36px;height:40px;background:#7b390eaa;color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.slide-arrow.prev{left:12px}.slide-arrow.next{right:12px}
+.dots{display:flex;justify-content:center;gap:9px;margin-top:14px;position:relative;z-index:2}
+.dot{width:24px;height:4px;background:#ffffff77;border-radius:9px;cursor:pointer;transition:all .25s}
+.dot.active{background:#fff;width:36px}
 
-<style>
-/* Screenshot-inspired educational demo polish */
-.herohead{min-height:148px;grid-template-columns:104px minmax(0,1fr) 104px;padding:10px clamp(12px,3vw,48px);}
-.person{position:relative;overflow:hidden;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;height:128px!important;display:block!important;}
-.person .avatar-head{position:absolute;width:43px;height:49px;left:50%;top:9px;transform:translateX(-50%);border-radius:48% 48% 44% 44%;background:linear-gradient(145deg,#d9a47d,#f0c5a0);box-shadow:inset -6px -2px 0 #b77e5c;}
-.person .avatar-body{position:absolute;width:88px;height:76px;left:50%;top:53px;transform:translateX(-50%);border-radius:48% 48% 8px 8px;background:linear-gradient(110deg,#f2a05e,#d96d35);clip-path:polygon(20% 0,80% 0,100% 100%,0 100%);}
-.person.dignitary .avatar-body{background:linear-gradient(110deg,#5a626c,#252d37);}
-.person small{position:absolute;bottom:0;left:0;right:0;font-size:9px;color:#45566a;text-align:center;}
-.seal{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1.05;width:82px;height:82px;border:3px double #b28a2f;background:radial-gradient(circle,#fffef5 55%,#f5e9c3);color:#765a1c;border-radius:50%;}
-.seal .seal-ring{font-size:19px;color:#b18a2c}.seal b{font-size:12px}.seal strong{font-size:11px}.seal small{font-size:6px;margin-top:3px}
-.banner{min-height:305px;padding:20px 5% 12px;}
-.slide-copy{position:relative;z-index:2}.banner .quote{max-width:680px;margin-bottom:10px;padding:12px 18px;font-size:11px;line-height:1.55}
-.banner h2{font-size:16px;margin:7px 0 0;color:#fff8e9}
-.banner-stage{height:145px;max-width:730px;margin:2px auto 0;position:relative;display:flex;align-items:flex-end;justify-content:center;gap:clamp(4px,4vw,35px);z-index:2}
-.stage-person{width:95px;height:112px;position:relative;display:block;filter:drop-shadow(0 5px 4px #78330c40)}
-.stage-person i{position:absolute;width:38px;height:42px;border-radius:48%;left:50%;top:2px;transform:translateX(-50%);background:linear-gradient(145deg,#f1c49e,#c9875f)}
-.stage-person b{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:88px;height:78px;border-radius:42% 42% 0 0;background:linear-gradient(110deg,#e8d8c1,#7b8b9c);clip-path:polygon(22% 0,78% 0,100% 100%,0 100%)}
-.stage-person.p-two{height:125px;width:105px}.stage-person.p-two i{width:42px;height:46px}.stage-person.p-two b{width:100px;height:86px;background:linear-gradient(110deg,#f4a36c,#e66e32)}
-.stage-person.p-three b{background:linear-gradient(110deg,#4d5968,#1f2d3c)}
-.stage-person small{position:absolute;bottom:2px;left:0;right:0;color:#fff;font-size:8px;text-shadow:0 1px 3px #333}
-.stage-emblem{width:104px;height:104px;align-self:flex-end;margin-bottom:-1px;border-radius:50%;border:5px solid #f8e6a6;background:radial-gradient(circle,#fffef4 55%,#f6e5ad 56%,#fff 70%);box-shadow:0 4px 16px #7a310c55;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#765a1c;z-index:3;line-height:1.1}
-.stage-emblem span{font-size:22px;color:#c58a26}.stage-emblem b{font-size:12px;text-align:center}.stage-emblem small{font-size:6px;margin-top:4px}
-.slide-arrow{position:absolute;top:42%;z-index:4;border:0;border-radius:8px;width:34px;height:38px;background:#7b390eaa;color:white;font-size:30px;line-height:25px;cursor:pointer}.slide-arrow.prev{left:0}.slide-arrow.next{right:0}
-.banner-pattern{position:absolute;bottom:0;left:0;right:0;height:38px;background:#ffffff1c;color:#ffe1bd;letter-spacing:7px;font-size:22px;white-space:nowrap;overflow:hidden;padding:3px 12px;}
-.dots{display:flex;justify-content:center;gap:9px;margin-top:7px}.dot{width:22px;height:3px;background:#ffffff88;border-radius:9px}.dot.active{background:#fff}
-.home-card{max-width:760px;margin:28px auto;padding:28px 34px;border-radius:5px;background:linear-gradient(110deg,#fff,#fffdf1);}
-.panel h3{border-left-width:6px}
-.page.show{animation:pageIn .28s ease both}@keyframes pageIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
-.panel{transition:box-shadow .2s,transform .2s}.panel:focus-within{box-shadow:0 7px 22px #17385d15}
-@media(max-width:600px){.herohead{min-height:124px;grid-template-columns:54px minmax(0,1fr) 54px;padding:8px 7px}.person{height:78px!important}.person .avatar-head{width:29px;height:33px;top:4px}.person .avatar-body{width:54px;height:46px;top:34px}.person small{font-size:7px}.seal{width:58px;height:58px}.seal .seal-ring{font-size:13px}.seal b{font-size:9px}.seal strong{font-size:8px}.seal small{font-size:5px}.banner{min-height:260px;padding:15px 10px 10px}.banner .quote{font-size:9px;padding:10px 12px}.banner h2{font-size:13px}.banner-stage{height:126px;gap:2px}.stage-person{width:65px;height:91px}.stage-person i{width:30px;height:33px}.stage-person b{width:62px;height:62px}.stage-person.p-two{width:72px;height:101px}.stage-person.p-two i{width:34px;height:36px}.stage-person.p-two b{width:70px;height:70px}.stage-emblem{width:76px;height:76px;border-width:4px}.stage-emblem span{font-size:16px}.stage-emblem b{font-size:9px}.stage-emblem small{font-size:5px}.slide-arrow{width:25px;height:30px;font-size:23px}.banner-pattern{height:28px;font-size:16px}.dots{margin-top:6px}.home-card{max-width:none}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
+/* Cards & Forms */
+.home-card{max-width:860px;margin:26px auto;padding:clamp(22px,4vw,34px);border:1px solid #e8e6dc;border-radius:12px;background:#fff;box-shadow:0 10px 30px #1b35500d}
+.home-card h2{font-size:clamp(20px,3vw,26px);color:#203d60;margin:0 0 10px}
+.home-card p{font-size:14px;color:var(--muted);margin:0 0 16px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{border:0;border-radius:8px;padding:11px 17px;background:#bd5b13;color:#fff;font-weight:700;font-size:13px;cursor:pointer;transition:transform .15s,filter .15s}
+.btn:hover:not(:disabled){filter:brightness(1.06);transform:translateY(-1px)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.btn.blue{background:linear-gradient(135deg,#173b63,#285987)}
+.btn.light{background:#fff;color:#445;border:1px solid #cbd4df}
+.wrap{max-width:880px;margin:24px auto;padding:0 14px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;margin:16px 0;box-shadow:0 5px 18px #18314d09;overflow:hidden}
+.panel h3{background:linear-gradient(100deg,#17385d,#244c75);color:#fff;font-size:14px;margin:0;padding:12px 16px;border-left:5px solid var(--gold)}
+.inside{padding:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.field label{display:block;font-size:13px;margin-bottom:6px;font-weight:600;color:#34465c}
+.field input,.field select{width:100%;min-height:42px;border:1px solid #d3dbe5;border-radius:7px;background:#fbfcfe;padding:9px 12px;font-size:13px;color:#24364b}
+.field input:focus,.field select:focus{outline:none;border-color:#5483ad;box-shadow:0 0 0 3px #5483ad20;background:#fff}
+.field input.invalid,.field select.invalid{border-color:var(--red);background:#fff8f8}
+.required{color:var(--red)}
+.hint{font-size:12px;color:var(--red);margin:5px 0 0;min-height:16px}
+.ok-msg{font-size:12px;color:var(--green);font-weight:600;margin:6px 0 0}
+.radio-list{display:flex;flex-wrap:wrap;gap:12px 20px;font-size:13px;color:#3c4e63}
+.radio-list label,.checks label{display:flex;align-items:flex-start;gap:7px;line-height:1.5;cursor:pointer}
+.checks{display:grid;gap:10px;font-size:13px;color:#4f5f73}
+.notice{background:#fff8df;border:1px solid #f0dfa5;color:#705616;padding:12px 14px;border-radius:8px;font-size:13px;margin:12px 0}
+.captcha-row{display:flex;align-items:center;gap:8px}
+.captcha-box{flex:1;font-family:monospace;font-size:18px;font-weight:800;letter-spacing:4px;text-align:center;background:#eef3f8;border:1px dashed #6a88a8;border-radius:7px;padding:9px;color:#15365b;user-select:none}
+.refresh-btn{min-width:42px;height:42px;border:1px solid #cbd4df;border-radius:7px;background:#fff;font-size:18px;cursor:pointer}
+.timer-box{display:inline-block;margin-left:10px;font-size:13px;font-weight:700;color:var(--navy)}
+.actions.bottom{justify-content:flex-end;margin-bottom:24px}
+.page{display:none}.page.show{display:block;animation:pageIn .25s ease both}
+@keyframes pageIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+footer{background:#142f4e;color:#dce5ef;text-align:center;padding:20px 12px;font-size:12px;border-top:4px solid var(--orange);margin-top:30px}
 
+@media(max-width:600px){
+  .grid,.grid.four{grid-template-columns:1fr}
+  .slide-arrow{width:28px;height:34px;font-size:22px}
+  .nav{top:33px}
+}
+</style>
 </head>
 <body>
-<div class="demo">माननीय भारत के मुख्यमंत्री श्री योगी आदित्यनाथ — सीएम कमल योजना वेबसाइट चालू है कृपया फॉर्म सबमिट करें।</div>
-<div class="govbar"><span>उत्तर प्रदेश सरकार | Government of Uttar Pradesh</span><span>A− &nbsp; A &nbsp; A+</span></div>
+
+<div class="demo-bar">⚠️ शैक्षणिक डेमो / UI अभ्यास प्रोजेक्ट — यह कोई आधिकारिक सरकारी वेबसाइट नहीं है। यहाँ वास्तविक आधार या निजी जानकारी दर्ज न करें।</div>
+<div class="topbar"><span>वेब डिज़ाइन अभ्यास पोर्टल (Non-Official Demo)</span><span>HTML • CSS • JS</span></div>
+
 <header class="herohead">
-<div class="portrait person governor" aria-label="काल्पनिक चित्र"><span class="avatar-head"></span><span class="avatar-body"></span><small>प्रतीकात्मक चित्र</small></div>
-<div class="brand"><div class="seal"><span class="seal-ring">✦</span><b>CM</b><strong>KAMAL</strong><small>फ्री 20000 योजना</small></div><h1>मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM-KAMAL)</h1><p>सीएम कमाल योजना — स्वावलंबन एवं उद्यमशीलता</p></div>
-<div class="portrait person dignitary" aria-label="काल्पनिक चित्र"><span class="avatar-head"></span><span class="avatar-body"></span><small>प्रतीकात्मक चित्र</small></div>
+  <div class="avatar-box">प्रतीकात्मक<br>चित्र</div>
+  <div class="brand">
+    <div class="seal">DEMO<br>UI<br>PORTAL</div>
+    <h1>महिला स्वावलंबन एवं कौशल विकास — अभ्यास पोर्टल</h1>
+    <p>केवल HTML / CSS / JavaScript सीखने और टेस्टिंग के लिए</p>
+  </div>
+  <div class="avatar-box right">प्रतीकात्मक<br>चित्र</div>
 </header>
-<nav class="nav"><a href="#home" class="active" data-page="home">मुख्य पृष्ठ</a><a href="#apply" data-page="apply">स्वयं आवेदन करना है</a><a href="#help" data-page="apply">किसी अन्य की सहायता से फॉर्म भरना है</a><a href="#status" data-page="status">आवेदन की स्थिति</a><a href="#login" data-page="login">अधिकारी लॉगिन</a></nav>
+
+<nav class="nav">
+  <a href="#home" class="active" data-page="home">मुख्य पृष्ठ</a>
+  <a href="#apply" data-page="apply">डेमो फॉर्म भरें</a>
+  <a href="#status" data-page="status">स्थिति देखें (डेमो)</a>
+</nav>
+
 <main>
-<section id="home" class="page show"><div class="banner"><div class="slide-copy"><div class="quote">नारी शक्ति, कौशल विकास और आत्मनिर्भरता को प्रोत्साहित करने की अवधारणा पर आधारित शैक्षणिक पोर्टल। यह नमूना केवल UI अभ्यास के लिए बनाया गया है।</div><h2>— महिला स्वावलंबन एवं उद्यमशीलता —</h2></div><div class="banner-stage"><button class="slide-arrow prev" aria-label="पिछली स्लाइड" onclick="changeSlide(-1)">‹</button><div class="stage-person p-one"><i></i><b></b><small>प्रतीकात्मक</small></div><div class="stage-person p-two"><i></i><b></b><small>प्रतीकात्मक</small></div><div class="stage-emblem"><span>✿</span><b>CM<br>KAMAL</b><small>EDUCATION DEMO</small></div><div class="stage-person p-three"><i></i><b></b><small>प्रतीकात्मक</small></div><button class="slide-arrow next" aria-label="अगली स्लाइड" onclick="changeSlide(1)">›</button></div><div class="banner-pattern">✿　❀　₹　✿　❀　₹　✿　❀　₹　✿</div><div class="dots" aria-label="स्लाइड संकेत"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div></div><div class="home-card"><h2>महिलाओं के स्वावलंबन की नई पहल</h2><p>आधार eKYC एवं पंजीकरण वाले वास्तविक सरकारी कार्यों का कोई सत्यापन इस डेमो में नहीं होता।</p><div class="actions"><button class="btn" onclick="showPage('apply')">स्वयं आवेदन करना है</button><button class="btn blue" onclick="showPage('apply')">किसी अन्य की सहायता से फॉर्म भरना है</button><button class="btn light" onclick="showPage('status')">स्थिति देखें</button></div></div></section>
-<section id="apply" class="page"><div class="wrap">
-<div class="panel"><h3>चरण 1 — पहचान सत्यापन / Authentication</h3><div class="inside"><div class="field"><label>डेमो पहचान संख्या (केवल अभ्यास) <span class="required">*</span></label><input placeholder="उदाहरण: DEMO-1234" maxlength="20"><p class="hint">यहाँ आधार नंबर या वास्तविक पहचान जानकारी दर्ज न करें।</p></div><div class="checks" style="margin:12px 0"><label><input type="checkbox"> मैं समझता/समझती हूँ कि यह केवल अभ्यास फॉर्म है और कोई सरकारी सत्यापन नहीं होगा।</label></div><div class="grid"><div class="field"><label>डेमो कैप्चा</label><input value="DEMO 7K2" readonly></div><div class="field"><label>कैप्चा भरें <span class="required">*</span></label><input placeholder="DEMO 7K2"></div></div><p class="hint">इस डेमो में OTP नहीं भेजा जाता।</p><button class="btn blue" type="button" onclick="alert('डेमो: OTP सेवा उपलब्ध नहीं है।')">डेमो सत्यापन</button></div></div>
-<div class="panel"><h3>चरण 2 — मतदाता पहचान (EPIC) संबंधी जानकारी</h3><div class="inside"><p>क्या आपके पास मतदाता पहचान कार्ड (EPIC) उपलब्ध है? <span class="required">*</span></p><div class="radio-list"><label><input type="radio" name="epic"> EPIC नंबर उपलब्ध है</label><label><input type="radio" name="epic"> फॉर्म-6 पंजीकरण संख्या उपलब्ध है</label><label><input type="radio" name="epic"> उपरोक्त दोनों उपलब्ध नहीं हैं</label></div></div></div>
-<div class="notice">आगे का फॉर्म (चरण 3) देखने के लिए ऊपर दिए गए विकल्पों में से कोई एक चुनें। यह चयन केवल अभ्यास के लिए है।</div>
-<div class="panel"><h3>चरण 3 — पता व अन्य विवरण</h3><div class="inside"><div class="field"><label>क्षेत्र <span class="required">*</span></label><div class="radio-list"><label><input type="radio" name="area" checked> ग्रामीण</label><label><input type="radio" name="area"> शहरी</label></div></div><div class="grid four" style="margin-top:12px"><div class="field"><label>जनपद <span class="required">*</span></label><select><option>— चुनें —</option><option>डेमो जनपद 1</option><option>डेमो जनपद 2</option></select></div><div class="field"><label>तहसील <span class="required">*</span></label><select><option>— चुनें —</option><option>डेमो तहसील</option></select></div><div class="field"><label>ब्लॉक <span class="required">*</span></label><select><option>— चुनें —</option><option>डेमो ब्लॉक</option></select></div><div class="field"><label>ग्राम पंचायत / वार्ड <span class="required">*</span></label><select><option>— चुनें —</option><option>डेमो पंचायत</option></select></div></div></div></div>
-<div class="panel"><h3>वैवाहिक स्थिति</h3><div class="inside"><p>वैवाहिक स्थिति <span class="required">*</span></p><div class="radio-list"><label><input type="radio" name="marital"> विवाहित</label><label><input type="radio" name="marital"> अविवाहित</label><label><input type="radio" name="marital"> तलाकशुदा</label><label><input type="radio" name="marital"> विधवा</label></div></div></div>
-<div class="panel"><h3>वर्ग</h3><div class="inside"><p>वर्ग <span class="required">*</span></p><div class="radio-list"><label><input type="radio" name="category"> सामान्य वर्ग</label><label><input type="radio" name="category"> अन्य पिछड़ा वर्ग</label><label><input type="radio" name="category"> अनुसूचित जाति</label><label><input type="radio" name="category"> अनुसूचित जनजाति</label><label><input type="radio" name="category"> आर्थिक रूप से कमजोर वर्ग (E.W.S.)</label></div><p class="hint">डेमो में किसी प्रमाण-पत्र की जाँच नहीं होती।</p></div></div>
-<div class="panel"><h3>प्रस्तावित कार्य क्षेत्र व व्यवसाय</h3><div class="inside grid"><div class="field"><label>आप किस सेक्टर में कार्य करना चाहती हैं?</label><select><option>— सेक्टर चुनें —</option><option>सेवा</option><option>उत्पादन</option><option>व्यापार</option></select></div><div class="field"><label>व्यवसाय चुनें</label><select><option>— व्यवसाय चुनें —</option><option>सिलाई</option><option>खाद्य प्रसंस्करण</option><option>अन्य</option></select></div></div></div>
-<div class="panel"><h3>चरण 4 — स्व-घोषणा</h3><div class="inside checks"><label><input type="checkbox"> 1. म
-पूरा फॉर्म भर के सबमिट करें कम कमल योजना में</label><label><input type="checkbox"> 2. सीएम कमल योजना श्री योगी आदित्यनाथ जी द्वारा प्रसारित</label><label><input type="checkbox"> 3. इस फॉर्म को भर के सबमिट कर दें</label><label><input type="checkbox"> 4. मैं किसी अन्य व्यक्ति की निजी जानकारी दर्ज नहीं करूँगा/करूँगी।</label></div></div>
-<div class="panel"><h3>आवेदक का नाम एवं संपर्क</h3><div class="inside"><div class="notice">अपना मोबाइल नंबर, आधार नंबर या OTP भरें।</div><div class="grid"><div class="field"><label>नाम<span class="required">*</span></label><input placeholder="उदाहरण:उपयोगकर्ता"></div><div class="field"><label>मोबाइल नंबर</label><input placeholder="उदाहरण: TEST-000"></div></div><p class="hint">यह जानकारी ब्राउज़र से कहीं भेजी या सेव नहीं की जाती।</p></div></div>
-<div class="actions bottom"><button class="btn light" onclick="showPage('home')">मुख्य पृष्ठ</button><button class="btn light" onclick="document.querySelectorAll('#apply input').forEach(x=>{if(x.type!=='radio'&&x.type!=='checkbox')x.value='';else x.checked=false})">फॉर्म रीसेट</button><button class="btn blue" onclick="alert('आपका आवेदन जमा हो गया।')">पूरा करें</button></div>
-</div></section>
-<section id="status" class="page"><div class="wrap"><div class="panel"><h3>आवेदन की स्थिति — डेमो</h3><div class="inside"><div class="field"><label>डेमो संदर्भ संख्या</label><input placeholder="DEMO-0000"></div><p class="hint">वास्तविक आवेदन स्थिति उपलब्ध है। साइड अभी स्लो है</p><button class="btn blue" onclick="alert('यह पोर्टल वास्तविक आवेदन की स्थिति दिखाता।')">स्थिति देखें</button></div></div></div></section>
-<section id="login" class="page"><div class="wrap"><div class="panel"><h3>अधिकारी लॉगिन — निष्क्रिय डेमो</h3><div class="inside">
+  <!-- HOME PAGE -->
+  <section id="home" class="page show">
+    <div class="banner">
+      <button class="slide-arrow prev" aria-label="पिछली स्लाइड" onclick="changeSlide(-1)">‹</button>
+      <div class="slide-track" id="slideTrack">
+        <div class="quote" id="slideQuote">यह एक शैक्षणिक UI अभ्यास पोर्टल है जिसमें स्मूद स्लाइडर, वर्किंग कैप्चा जनरेटर, फॉर्म वैलिडेशन और डेमो OTP टाइमर का कोड शामिल है।</div>
+        <h2 id="slideTitle">— स्लाइड 1: स्मूद UI डिज़ाइन अभ्यास —</h2>
+      </div>
+      <button class="slide-arrow next" aria-label="अगली स्लाइड" onclick="changeSlide(1)">›</button>
+      <div class="dots" id="slideDots">
+        <span class="dot active" onclick="goToSlide(0)"></span>
+        <span class="dot" onclick="goToSlide(1)"></span>
+        <span class="dot" onclick="goToSlide(2)"></span>
+      </div>
+    </div>
 
+    <div class="home-card">
+      <h2>इंटरैक्टिव फॉर्म और UI डेमो</h2>
+      <p>नीचे दिए गए बटन पर क्लिक करके डेमो फॉर्म खोलें। इसमें कोई भी डेटा किसी सर्वर पर नहीं भेजा जाता और न ही कोई असली OTP आता है।</p>
+      <div class="actions">
+        <button class="btn" onclick="showPage('apply')">डेमो फॉर्म खोलें</button>
+        <button class="btn light" onclick="showPage('status')">डेमो स्थिति देखें</button>
+      </div>
+    </div>
+  </section>
 
-कृपया पुनः प्रयास करें हो जाएगा</div></div></div></section>
-</main><footer>₹20000 🤑 | CM-KAMAL नाम का उपयोग केवल संदर्भ समझाने के लिए | आधिकारिक सरकारी पोर्टल है</footer>
-<script>
-let slideIndex=0;function changeSlide(dir){slideIndex=(slideIndex+dir+3)%3;document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===slideIndex));const stage=document.querySelector('.banner-stage');if(stage){stage.animate([{opacity:.55,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],{duration:260,easing:'ease-out'});}}
-function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('show'));const page=document.getElementById(id);if(page)page.classList.add('show');document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',a.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
-document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showPage(a.dataset.page)}));
-</script>
-</body></html>
+  <!-- APPLY DEMO FORM PAGE -->
+  <section id="apply" class="page">
+    <div class="wrap">
+      <form id="demoForm" novalidate>
+
+        <!-- STEP 1: Captcha & Fake OTP Timer -->
+        <div class="panel">
+          <h3>चरण 1 — डेमो मोबाइल नंबर, कैप्चा व OTP टाइमर</h3>
+          <div class="inside">
+            <div class="grid">
+              <div class="field">
+                <label for="mobileInput">डेमो मोबाइल नंबर (10 अंक) <span class="required">*</span></label>
+                <input id="mobileInput" type="tel" maxlength="10" placeholder="उदाहरण: 9876543210 (केवल टेस्ट)">
+                <p class="hint" id="mobileErr"></p>
+              </div>
+              <div class="field">
+                <label for="nameInput">आवेदक का नाम <span class="required">*</span></label>
+                <input id="nameInput" type="text" placeholder="उदाहरण: डेमो उपयोगकर्ता">
+                <p class="hint" id="nameErr"></p>
+              </div>
+            </div>
+
+            <div class="grid" style="margin-top:12px">
+              <div class="field">
+                <label>डेमो कैप्चा कोड</label>
+                <div class="captcha-row">
+                  <div class="captcha-box" id="captchaDisplay">AB12CD</div>
+                  <button type="button" class="refresh-btn" title="नया कैप्चा" onclick="generateCaptcha()">↻</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="captchaInput">कैप्चा यहाँ भरें <span class="required">*</span></label>
+                <input id="captchaInput" type="text" placeholder="ऊपर दिख रहा कोड दर्ज करें" autocomplete="off">
+                <p class="hint" id="captchaErr"></p>
+              </div>
+            </div>
+
+            <div style="margin-top:14px;display:flex;align-items:center;flex-wrap:wrap;gap:8px">
+              <button type="button" class="btn blue" id="otpBtn" onclick="startFakeOtp()">डेमो OTP भेजें</button>
+              <span class="timer-box" id="otpTimer"></span>
+            </div>
+            <p class="ok-msg" id="otpMsg"></p>
+          </div>
+        </div>
+
+        <!-- STEP 2: Address -->
+        <div class="panel">
+          <h3>चरण 2 — पता व क्षेत्र विवरण</h3>
+          <div class="inside">
+            <div class="field">
+              <label>क्षेत्र चुनें <span class="required">*</span></label>
+              <div class="radio-list">
+                <label><input type="radio" name="area" value="ग्रामीण" checked> ग्रामीण</label>
+                <label><input type="radio" name="area" value="शहरी"> शहरी</label>
+              </div>
+            </div>
+            <div class="grid four" style="margin-top:12px">
+              <div class="field">
+                <label for="district">जनपद <span class="required">*</span></label>
+                <select id="district">
+                  <option value="">— चुनें —</option>
+                  <option>डेमो जनपद 1</option>
+                  <option>डेमो जनपद 2</option>
+                </select>
+                <p class="hint" id="districtErr"></p>
+              </div>
+              <div class="field">
+                <label for="tehsil">तहसील</label>
+                <select id="tehsil">
+                  <option value="">— चुनें —</option>
+                  <option>डेमो तहसील</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="block">ब्लॉक</label>
+                <select id="block">
+                  <option value="">— चुनें —</option>
+                  <option>डेमो ब्लॉक</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="village">ग्राम पंचायत / वार्ड</label>
+                <select id="village">
+                  <option value="">— चुनें —</option>
+                  <option>डेमो पंचायत</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Category & Consent -->
+        <div class="panel">
+          <h3>चरण 3 — डेमो स्व-घोषणा</h3>
+          <div class="inside">
+            <div class="checks">
+              <label><input type="checkbox" id="consentCheck"> मैं समझता/समझती हूँ कि यह केवल HTML/CSS/JS अभ्यास फॉर्म है और कोई असली आवेदन या OTP प्रक्रिया यहाँ नहीं होती। <span class="required">*</span></label>
+            </div>
+            <p class="hint" id="consentErr"></p>
+          </div>
+        </div>
+
+        <div class="actions bottom">
+          <button type="button" class="btn light" onclick="showPage('home')">मुख्य पृष्ठ</button>
+          <button type="button" class="btn light" onclick="resetDemoForm()">फॉर्म रीसेट</button>
+          <button type="submit" class="btn">सबमिट करें (डेमो)</button>
+        </div>
+        <p class="ok-msg" id="submitMsg" style="text-align:right"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- STATUS PAGE -->
+  <section id="status" class="page">
+    <div class="wrap">
+      <div class="panel">
+        <h3>आवेदन की स्थिति — केवल डेमो</h3>
+        <div class="inside">
+          <div class="field">
+            <label for="refInput">डेमो संदर्भ संख्या</label>
+            <input id="refInput" placeholder="उदाहरण: DEMO-1234">
+          </div>
+          <p class="hint" id="statusMsg" style="color:var(--muted)"></p>
+          <button type="button" class="btn blue" style="margin-top:10px" onclick="checkDemoStatus()">स्थिति देखें</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>यह वेबसाइट केवल शैक्षणिक डेमो एवं वेब डेवलपमेंट अभ्यास के लिए बनाई गई है। किसी भी सरकारी विभाग से इसका कोई संबंध नहीं है।</footer>
+
+<!-- JavaScript फ़ाइल यहाँ जोड़ी गई है -->
+<script src="script.js"></script>
+</body>
+</html>
+
