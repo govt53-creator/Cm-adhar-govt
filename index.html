@@ -30,14 +30,51 @@ footer{background:#142f4e;color:#dce5ef;border-top:4px solid var(--orange);paddi
 @media(max-width:360px){.grid,.grid.three,.grid.four{grid-template-columns:1fr}.herohead{grid-template-columns:44px minmax(0,1fr) 44px}.portrait{height:43px}.brand h1{font-size:11px}.nav a{padding:11px 9px}}
 </style>
 
+<style>
+/* Screenshot-inspired educational demo polish */
+.herohead{min-height:148px;grid-template-columns:104px minmax(0,1fr) 104px;padding:10px clamp(12px,3vw,48px);}
+.person{position:relative;overflow:hidden;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;height:128px!important;display:block!important;}
+.person .avatar-head{position:absolute;width:43px;height:49px;left:50%;top:9px;transform:translateX(-50%);border-radius:48% 48% 44% 44%;background:linear-gradient(145deg,#d9a47d,#f0c5a0);box-shadow:inset -6px -2px 0 #b77e5c;}
+.person .avatar-body{position:absolute;width:88px;height:76px;left:50%;top:53px;transform:translateX(-50%);border-radius:48% 48% 8px 8px;background:linear-gradient(110deg,#f2a05e,#d96d35);clip-path:polygon(20% 0,80% 0,100% 100%,0 100%);}
+.person.dignitary .avatar-body{background:linear-gradient(110deg,#5a626c,#252d37);}
+.person small{position:absolute;bottom:0;left:0;right:0;font-size:9px;color:#45566a;text-align:center;}
+.seal{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1.05;width:82px;height:82px;border:3px double #b28a2f;background:radial-gradient(circle,#fffef5 55%,#f5e9c3);color:#765a1c;border-radius:50%;}
+.seal .seal-ring{font-size:19px;color:#b18a2c}.seal b{font-size:12px}.seal strong{font-size:11px}.seal small{font-size:6px;margin-top:3px}
+.banner{min-height:305px;padding:20px 5% 12px;}
+.slide-copy{position:relative;z-index:2}.banner .quote{max-width:680px;margin-bottom:10px;padding:12px 18px;font-size:11px;line-height:1.55}
+.banner h2{font-size:16px;margin:7px 0 0;color:#fff8e9}
+.banner-stage{height:145px;max-width:730px;margin:2px auto 0;position:relative;display:flex;align-items:flex-end;justify-content:center;gap:clamp(4px,4vw,35px);z-index:2}
+.stage-person{width:95px;height:112px;position:relative;display:block;filter:drop-shadow(0 5px 4px #78330c40)}
+.stage-person i{position:absolute;width:38px;height:42px;border-radius:48%;left:50%;top:2px;transform:translateX(-50%);background:linear-gradient(145deg,#f1c49e,#c9875f)}
+.stage-person b{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:88px;height:78px;border-radius:42% 42% 0 0;background:linear-gradient(110deg,#e8d8c1,#7b8b9c);clip-path:polygon(22% 0,78% 0,100% 100%,0 100%)}
+.stage-person.p-two{height:125px;width:105px}.stage-person.p-two i{width:42px;height:46px}.stage-person.p-two b{width:100px;height:86px;background:linear-gradient(110deg,#f4a36c,#e66e32)}
+.stage-person.p-three b{background:linear-gradient(110deg,#4d5968,#1f2d3c)}
+.stage-person small{position:absolute;bottom:2px;left:0;right:0;color:#fff;font-size:8px;text-shadow:0 1px 3px #333}
+.stage-emblem{width:104px;height:104px;align-self:flex-end;margin-bottom:-1px;border-radius:50%;border:5px solid #f8e6a6;background:radial-gradient(circle,#fffef4 55%,#f6e5ad 56%,#fff 70%);box-shadow:0 4px 16px #7a310c55;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#765a1c;z-index:3;line-height:1.1}
+.stage-emblem span{font-size:22px;color:#c58a26}.stage-emblem b{font-size:12px;text-align:center}.stage-emblem small{font-size:6px;margin-top:4px}
+.slide-arrow{position:absolute;top:42%;z-index:4;border:0;border-radius:8px;width:34px;height:38px;background:#7b390eaa;color:white;font-size:30px;line-height:25px;cursor:pointer}.slide-arrow.prev{left:0}.slide-arrow.next{right:0}
+.banner-pattern{position:absolute;bottom:0;left:0;right:0;height:38px;background:#ffffff1c;color:#ffe1bd;letter-spacing:7px;font-size:22px;white-space:nowrap;overflow:hidden;padding:3px 12px;}
+.dots{display:flex;justify-content:center;gap:9px;margin-top:7px}.dot{width:22px;height:3px;background:#ffffff88;border-radius:9px}.dot.active{background:#fff}
+.home-card{max-width:760px;margin:28px auto;padding:28px 34px;border-radius:5px;background:linear-gradient(110deg,#fff,#fffdf1);}
+.panel h3{border-left-width:6px}
+.page.show{animation:pageIn .28s ease both}@keyframes pageIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.panel{transition:box-shadow .2s,transform .2s}.panel:focus-within{box-shadow:0 7px 22px #17385d15}
+@media(max-width:600px){.herohead{min-height:124px;grid-template-columns:54px minmax(0,1fr) 54px;padding:8px 7px}.person{height:78px!important}.person .avatar-head{width:29px;height:33px;top:4px}.person .avatar-body{width:54px;height:46px;top:34px}.person small{font-size:7px}.seal{width:58px;height:58px}.seal .seal-ring{font-size:13px}.seal b{font-size:9px}.seal strong{font-size:8px}.seal small{font-size:5px}.banner{min-height:260px;padding:15px 10px 10px}.banner .quote{font-size:9px;padding:10px 12px}.banner h2{font-size:13px}.banner-stage{height:126px;gap:2px}.stage-person{width:65px;height:91px}.stage-person i{width:30px;height:33px}.stage-person b{width:62px;height:62px}.stage-person.p-two{width:72px;height:101px}.stage-person.p-two i{width:34px;height:36px}.stage-person.p-two b{width:70px;height:70px}.stage-emblem{width:76px;height:76px;border-width:4px}.stage-emblem span{font-size:16px}.stage-emblem b{font-size:9px}.stage-emblem small{font-size:5px}.slide-arrow{width:25px;height:30px;font-size:23px}.banner-pattern{height:28px;font-size:16px}.dots{margin-top:6px}.home-card{max-width:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+
 </head>
 <body>
 <div class="demo">शैक्षणिक डेमो — यह आधिकारिक सरकारी वेबसाइट नहीं है। कोई वास्तविक आवेदन/OTP जमा नहीं होता।</div>
 <div class="govbar"><span>उत्तर प्रदेश सरकार | Government of Uttar Pradesh</span><span>A− &nbsp; A &nbsp; A+</span></div>
-<header class="herohead"><div class="portrait">प्रतीकात्मक<br>चित्र</div><div class="brand"><div class="seal">CM<br>KAMAL<br>योजना</div><h1>मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM-KAMAL)</h1><p>सीएम कमाल योजना — स्वावलंबन एवं उद्यमशीलता</p></div><div class="portrait right">प्रतीकात्मक<br>चित्र</div></header>
+<header class="herohead">
+<div class="portrait person governor" aria-label="काल्पनिक चित्र"><span class="avatar-head"></span><span class="avatar-body"></span><small>प्रतीकात्मक चित्र</small></div>
+<div class="brand"><div class="seal"><span class="seal-ring">✦</span><b>CM</b><strong>KAMAL</strong><small>शैक्षणिक डेमो</small></div><h1>मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM-KAMAL)</h1><p>सीएम कमाल योजना — स्वावलंबन एवं उद्यमशीलता</p></div>
+<div class="portrait person dignitary" aria-label="काल्पनिक चित्र"><span class="avatar-head"></span><span class="avatar-body"></span><small>प्रतीकात्मक चित्र</small></div>
+</header>
 <nav class="nav"><a href="#home" class="active" data-page="home">मुख्य पृष्ठ</a><a href="#apply" data-page="apply">स्वयं आवेदन करना है</a><a href="#help" data-page="apply">किसी अन्य की सहायता से फॉर्म भरना है</a><a href="#status" data-page="status">आवेदन की स्थिति</a><a href="#login" data-page="login">अधिकारी लॉगिन</a></nav>
 <main>
-<section id="home" class="page show"><div class="banner"><div class="quote">नारी शक्ति और आत्मनिर्भरता को बढ़ावा देने के उद्देश्य से प्रस्तुत यह केवल एक शैक्षणिक नमूना पोर्टल है। नीचे दिए गए बटन से डेमो आवेदन फॉर्म का लेआउट देखा जा सकता है।</div><h2>योजना का परिचय एवं स्वावलंबन</h2><div class="leaders">✦　✧　✦　✧　✦</div><div class="dots">━━　○　○　○</div></div><div class="home-card"><h2>महिलाओं के स्वावलंबन की नई पहल</h2><p>आधार eKYC एवं पंजीकरण वाले वास्तविक सरकारी कार्यों का कोई सत्यापन इस डेमो में नहीं होता।</p><div class="actions"><button class="btn" onclick="showPage('apply')">स्वयं आवेदन करना है</button><button class="btn blue" onclick="showPage('apply')">किसी अन्य की सहायता से फॉर्म भरना है</button><button class="btn light" onclick="showPage('status')">स्थिति देखें</button></div></div></section>
+<section id="home" class="page show"><div class="banner"><div class="slide-copy"><div class="quote">नारी शक्ति, कौशल विकास और आत्मनिर्भरता को प्रोत्साहित करने की अवधारणा पर आधारित शैक्षणिक पोर्टल। यह नमूना केवल UI अभ्यास के लिए बनाया गया है।</div><h2>— महिला स्वावलंबन एवं उद्यमशीलता —</h2></div><div class="banner-stage"><button class="slide-arrow prev" aria-label="पिछली स्लाइड" onclick="changeSlide(-1)">‹</button><div class="stage-person p-one"><i></i><b></b><small>प्रतीकात्मक</small></div><div class="stage-person p-two"><i></i><b></b><small>प्रतीकात्मक</small></div><div class="stage-emblem"><span>✿</span><b>CM<br>KAMAL</b><small>EDUCATION DEMO</small></div><div class="stage-person p-three"><i></i><b></b><small>प्रतीकात्मक</small></div><button class="slide-arrow next" aria-label="अगली स्लाइड" onclick="changeSlide(1)">›</button></div><div class="banner-pattern">✿　❀　₹　✿　❀　₹　✿　❀　₹　✿</div><div class="dots" aria-label="स्लाइड संकेत"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div></div><div class="home-card"><h2>महिलाओं के स्वावलंबन की नई पहल</h2><p>आधार eKYC एवं पंजीकरण वाले वास्तविक सरकारी कार्यों का कोई सत्यापन इस डेमो में नहीं होता।</p><div class="actions"><button class="btn" onclick="showPage('apply')">स्वयं आवेदन करना है</button><button class="btn blue" onclick="showPage('apply')">किसी अन्य की सहायता से फॉर्म भरना है</button><button class="btn light" onclick="showPage('status')">स्थिति देखें</button></div></div></section>
 <section id="apply" class="page"><div class="wrap">
 <div class="panel"><h3>चरण 1 — पहचान सत्यापन / Demo Authentication</h3><div class="inside"><div class="field"><label>डेमो पहचान संख्या (केवल अभ्यास) <span class="required">*</span></label><input placeholder="उदाहरण: DEMO-1234" maxlength="20"><p class="hint">यहाँ आधार नंबर या वास्तविक पहचान जानकारी दर्ज न करें।</p></div><div class="checks" style="margin:12px 0"><label><input type="checkbox"> मैं समझता/समझती हूँ कि यह केवल अभ्यास फॉर्म है और कोई सरकारी सत्यापन नहीं होगा।</label></div><div class="grid"><div class="field"><label>डेमो कैप्चा</label><input value="DEMO 7K2" readonly></div><div class="field"><label>कैप्चा भरें <span class="required">*</span></label><input placeholder="DEMO 7K2"></div></div><p class="hint">इस डेमो में OTP नहीं भेजा जाता।</p><button class="btn blue" type="button" onclick="alert('डेमो: OTP सेवा उपलब्ध नहीं है।')">डेमो सत्यापन</button></div></div>
 <div class="panel"><h3>चरण 2 — मतदाता पहचान (EPIC) संबंधी जानकारी — डेमो</h3><div class="inside"><p>क्या आपके पास मतदाता पहचान कार्ड (EPIC) उपलब्ध है? <span class="required">*</span></p><div class="radio-list"><label><input type="radio" name="epic"> EPIC नंबर उपलब्ध है</label><label><input type="radio" name="epic"> फॉर्म-6 पंजीकरण संख्या उपलब्ध है</label><label><input type="radio" name="epic"> उपरोक्त दोनों उपलब्ध नहीं हैं</label></div></div></div>
@@ -54,6 +91,7 @@ footer{background:#142f4e;color:#dce5ef;border-top:4px solid var(--orange);paddi
 <section id="login" class="page"><div class="wrap"><div class="panel"><h3>अधिकारी लॉगिन — निष्क्रिय डेमो</h3><div class="inside">यह अनुभाग केवल लेआउट दिखाने के लिए है। लॉगिन सुविधा उपलब्ध नहीं है।</div></div></div></section>
 </main><footer>शैक्षणिक UI डेमो | CM-KAMAL नाम का उपयोग केवल संदर्भ समझाने के लिए | आधिकारिक सरकारी पोर्टल नहीं</footer>
 <script>
+let slideIndex=0;function changeSlide(dir){slideIndex=(slideIndex+dir+3)%3;document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===slideIndex));const stage=document.querySelector('.banner-stage');if(stage){stage.animate([{opacity:.55,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],{duration:260,easing:'ease-out'});}}
 function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('show'));const page=document.getElementById(id);if(page)page.classList.add('show');document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',a.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
 document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showPage(a.dataset.page)}));
 </script>
